@@ -1,6 +1,14 @@
 Welcome to the Honda_Cars_Sales_Analysis_Python wiki!
 
-## Highlights
+## Dataset Details:
+
+URL: https://www.kaggle.com/datasets/omartorres25/honda-data
+
+The dataset includes details such as the car's make and model, year, mileage, engine type, transmission type, and fuel type. It also includes information on the car's price, location, and seller type, whether it's a dealership or a private seller.
+The dataset contains around 10,000 rows of data and can be used to analyze the trends in used Honda car sales, pricing, and features across different regions in the US.
+
+
+## Highlights of the Analysis
 * This project repository focuses on providing a comprehensive analysis of Honda car sales, including sales data, consumer ratings, reviews, pricing variations, market performance, and more.
 * The repository emphasizes Honda's engineering heritage and dedication to excellence, innovation, and customer satisfaction.
 The statistical summary in the repository offers a concise overview of Honda car sales, including total sales, average sales, sales by region, sales by model, and other relevant metrics.
